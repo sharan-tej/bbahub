@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OU BBA English - BBAHub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/app.js" defer></script>
+</head>
+<body class="bg-white text-gray-900">
+
+    <!-- HEADER -->
+    <header class="bg-blue-600 text-white py-6 px-4 sm:px-6 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto">
+            <a href="index.html" class="text-2xl font-bold">BBAHub</a>
+            <p class="text-blue-100 text-sm mt-1">One-Day-Before Exam Notes for OU BBA Students</p>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-4xl mx-auto py-12 px-4 sm:px-6">
+
+        <!-- A. SUBJECT HEADER -->
+        <section class="mb-12">
+            <h1 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">OU BBA English</h1>
+            <p class="text-lg text-gray-700">
+                Everything you need to prepare calmly and score confidently.
+            </p>
+        </section>
+
+        <!-- B. EXAM TIMING NOTICE (PROMINENT) -->
+        <section class="mb-12">
+            <div class="bg-blue-50 border-2 border-blue-400 rounded-lg p-6 sm:p-8">
+                <p class="text-lg text-blue-900">
+                    🕘 <span class="font-semibold">One-Day-Before Exam Notes will be uploaded between 9–10 PM on the night before the exam.</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- C. NORMAL RESOURCES SECTION (EARLY ACCESS) -->
+        <section class="mb-12">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">Early Resources (Available Before Exam)</h2>
+
+            <div class="space-y-4">
+
+                <!-- Resource: Syllabus -->
+                <div class="bg-gray-50 border border-gray-200 rounded-lg p-6 hover:shadow-md transition">
+                    <div class="flex items-start justify-between">
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-900 mb-2">📋 Syllabus / Portion</h3>
+                            <p class="text-gray-600 text-sm">Complete syllabus and topics to cover for the exam.</p>
+                            <span class="inline-block mt-3 bg-green-100 text-green-800 text-xs font-semibold px-3 py-1 rounded-full">
+                                FREE
+                            </span>
+                        </div>
+                        <a href="notes/free-notes/english/syllabus-pattern.pdf" target="_blank" class="bg-blue-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-700 transition text-sm whitespace-nowrap">
+                            Download
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Resource: Paper Pattern -->
+                <div class="bg-gray-50 border border-gray-200 rounded-lg p-6 hover:shadow-md transition">
+                    <div class="flex items-start justify-between">
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-900 mb-2">📄 Paper Pattern</h3>
+                            <p class="text-gray-600 text-sm">Question types, marking scheme, and exam structure.</p>
+                            <span class="inline-block mt-3 bg-green-100 text-green-800 text-xs font-semibold px-3 py-1 rounded-full">
+                                FREE
+                            </span>
+                        </div>
+                        <a href="notes/free-notes/english/syllabus-pattern.pdf" target="_blank" class="bg-blue-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-700 transition text-sm whitespace-nowrap">
+                            Download
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Resource: Reference Material -->
+                <div class="bg-gray-50 border border-gray-200 rounded-lg p-6 hover:shadow-md transition">
+                    <div class="flex items-start justify-between">
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-900 mb-2">📚 Reference Material & Textbooks</h3>
+                            <p class="text-gray-600 text-sm">Recommended textbooks and reference materials.</p>
+                            <span class="inline-block mt-3 bg-green-100 text-green-800 text-xs font-semibold px-3 py-1 rounded-full">
+                                FREE
+                            </span>
+                        </div>
+                        <a href="notes/free-notes/english/Grammar.pdf" target="_blank" class="bg-blue-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-700 transition text-sm whitespace-nowrap">
+                            Download
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Resource: Basic Notes -->
+                <div class="bg-gray-50 border border-gray-200 rounded-lg p-6 hover:shadow-md transition">
+                    <div class="flex items-start justify-between">
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-900 mb-2">📝 Basic Notes</h3>
+                            <p class="text-gray-600 text-sm">Comprehensive study notes covering all topics.</p>
+                            <span class="inline-block mt-3 bg-green-100 text-green-800 text-xs font-semibold px-3 py-1 rounded-full">
+                                FREE
+                            </span>
+                        </div>
+                        <a href="notes/free-notes/english/notes.zip" target="_blank" class="bg-blue-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-700 transition text-sm whitespace-nowrap">
+                            Download
+                        </a>
+                    </div>
+                </div>
+
+                <!-- COMMENT: To add more resources:
+                     1. Copy the resource div block above
+                     2. Change the title (h3)
+                     3. Update description (p)
+                     4. Change href in the download link to actual PDF URL
+                -->
+
+            </div>
+        </section>
+
+        <!-- D. ONE-DAY-BEFORE EXAM NOTES SECTION -->
+        <section class="mb-12">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-8">One-Day-Before Exam Notes</h2>
+
+            <!-- Default state: Notes pending -->
+            <div id="notes-pending" class="bg-yellow-50 border-2 border-yellow-300 rounded-lg p-8 text-center">
+                <p class="text-lg text-yellow-900">
+                    ⏳ Final exam-focused notes will be uploaded between <span class="font-semibold">9–10 PM the night before the exam.</span>
+                </p>
+                <p class="text-gray-600 text-sm mt-3">
+                    Check back soon or refresh the page.
+                </p>
+            </div>
+
+            <!-- Active state: Notes available (hidden by default) -->
+            <div id="notes-available" class="bg-green-50 border-2 border-green-400 rounded-lg p-8 hidden">
+                <div class="flex items-start justify-between">
+                    <div>
+                        <h3 class="text-lg font-semibold text-green-900 mb-4">✓ One-Day-Before Exam Notes Available</h3>
+                        <p class="text-gray-700 mb-4">
+                            Highly simplified, exam-oriented notes designed for last-day revision. These notes focus on key concepts, important formulas, and exam-likely topics.
+                        </p>
+                        <span class="inline-block bg-green-100 text-green-800 text-xs font-semibold px-3 py-1 rounded-full">
+                            FREE
+                        </span>
+                    </div>
+                    <a href="notes/onenight-notes/english/onenight-before-notes.zip" target="_blank" class="bg-green-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-green-700 transition text-sm whitespace-nowrap ml-4">
+                        Download
+                    </a>
+                </div>
+            </div>
+
+            <!-- COMMENT: To enable notes:
+                 1. In your admin/data management, set a flag: hasOneDayNotes = true for English
+                 2. When page loads, if hasOneDayNotes is true, hide #notes-pending and show #notes-available
+                 3. Update the PDF link in the "Download" button above
+                 See assets/js/app.js for implementation
+            -->
+
+        </section>
+
+        <!-- E. UPDATE LOG (TRUST BUILDER) -->
+        <section class="border-t border-gray-200 pt-12">
+            <h3 class="text-xl font-bold text-gray-900 mb-6">Update Log</h3>
+
+            <div class="space-y-3 text-sm">
+                <p class="text-gray-700">
+                    <span class="font-semibold text-gray-900">Grammar notes added</span> – 10:48 PM
+                </p>
+                <p class="text-gray-700">
+                    <span class="font-semibold text-gray-900">Vocabulary section updated</span> – 10:15 PM
+                </p>
+                <p class="text-gray-700">
+                    <span class="font-semibold text-gray-900">Basic notes uploaded</span> – 2:30 PM
+                </p>
+                <p class="text-gray-700">
+                    <span class="font-semibold text-gray-900">Syllabus and paper pattern added</span> – 9:00 AM
+                </p>
+            </div>
+
+            <!-- COMMENT: To update the log:
+                 1. Add new entries to the top of this list
+                 2. Format: <span class="font-semibold">Action</span> – Time
+                 3. Keep timestamps realistic and in chronological descending order
+            -->
+
+        </section>
+
+    </main>
+
+    <!-- NAVIGATION FOOTER -->
+    <footer class="bg-gray-100 py-8 px-4 sm:px-6 mt-16">
+        <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p class="text-gray-700 text-sm">
+                Educational resource for OU BBA students. Free to use.
+            </p>
+            <a href="subjects.html" class="text-blue-600 font-semibold hover:text-blue-700">
+                ← Back to Subjects
+            </a>
+        </div>
+    </footer>
+
+    <!-- SCRIPT: Toggle One-Day-Before Notes -->
+    <script>
+        // COMMENT: This script checks if one-day-before notes should be shown
+        // 
+        // To enable notes for a subject, update the data structure below
+        // Example:
+        //   const subjectConfig = {
+        //       hasOneDayNotes: true,  // Set to true when notes are ready
+        //       notesUrl: "https://example.com/english-one-day-notes.pdf"
+        //   };
+
+        const subjectConfig = {
+            hasOneDayNotes: true,  // Set to true when notes are uploaded at 9 PM
+            notesUrl: "notes/onenight-notes/english/onenight-before-notes.zip"
+        };
+
+        function toggleNotes() {
+            const pendingDiv = document.getElementById('notes-pending');
+            const availableDiv = document.getElementById('notes-available');
+
+            if (subjectConfig.hasOneDayNotes) {
+                pendingDiv.classList.add('hidden');
+                availableDiv.classList.remove('hidden');
+            } else {
+                pendingDiv.classList.remove('hidden');
+                availableDiv.classList.add('hidden');
+            }
+        }
+
+        // Run on page load
+        document.addEventListener('DOMContentLoaded', toggleNotes);
+    </script>
+
+</body>
+</html>
